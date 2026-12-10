@@ -62,3 +62,6 @@ Kancharla Bansith Reddy
 
 Computer Science Student at UMBC
 
+## Application Screenshot
+
+![Campus Navigation System](screenshot.png)
